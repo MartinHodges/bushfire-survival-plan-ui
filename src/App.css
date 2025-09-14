@@ -1,0 +1,39 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.question {
+  margin: 20px 0;
+  min-width: 50%;
+}
+
+input, textarea, button {
+  margin: 10px 0;
+  padding: 10px;
+}
+
+button {
+  background: #007cba;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+button:hover {
+  background: #005a8b;
+}
+
+.plan {
+  background: #f5f5f5;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 5px;
+}
+
+.start-section, .questions-section, .choice-section {
+  margin: 20px 0;
+}
